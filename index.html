@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive photography portfolio for the HW7 CSS assignment.">
+  <title>Snapshot | Photography Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="sidebar" aria-label="Main navigation">
+    <a href="#home" aria-label="Home" title="Home" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+    </a>
+    <a href="gallery.html" aria-label="Gallery" title="Gallery">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h4l2-3h4l2 3h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="4"/></svg>
+    </a>
+    <a href="#contact" aria-label="Contact" title="Contact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+    </a>
+  </nav>
+  <main id="main">
+    <header class="hero" id="home">
+      <h1>Hey, I’m Snapshot</h1>
+      <p>A photography portfolio inspired by <a href="#">TEMPLATED</a>.</p>
+      <a class="button hero-button" href="#work">Continue</a>
+    </header>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">What’s New</h2>
+      <div class="photo-grid">
+        <a class="photo" href="assets/01.jpg">
+          <img src="assets/01.jpg" alt="Portrait of a man indoors" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/05.jpg">
+          <img src="assets/05.jpg" alt="Traditional building surrounded by trees" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/09.jpg">
+          <img src="assets/09.jpg" alt="Vintage vehicle with a board on top" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/02.jpg">
+          <img src="assets/02.jpg" alt="Portrait of a woman in a vehicle" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/06.jpg">
+          <img src="assets/06.jpg" alt="A person walking along a garden path" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/10.jpg">
+          <img src="assets/10.jpg" alt="Brown leather travel bag" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/03.jpg">
+          <img src="assets/03.jpg" alt="A person wearing sunglasses outdoors" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/07.jpg">
+          <img src="assets/07.jpg" alt="Machu Picchu beneath green mountain peaks" width="450" height="450" loading="lazy">
+        </a>
+      </div>
+      <a class="button" href="gallery.html">Full Gallery</a>
+    </section>
+
+    <section class="contact" id="contact" aria-label="About and contact">
+      <div class="contact-inner">
+        <div class="about" aria-labelledby="about-title">
+          <h2 id="about-title">About Me</h2>
+          <p>I’m Rashed Al Mousa, a computer engineering graduate. I built Snapshot as a CSS homework project to practise laying out an image-rich portfolio for desktop and mobile.</p>
+          <p>This collection brings portraits, everyday objects, and landscapes together. Open any photo to look at it on its own.</p>
+          <h3>Follow Me</h3>
+          <a href="https://github.com/RashedE0">GitHub</a>
+        </div>
+        <div class="message" aria-labelledby="contact-title">
+          <h2 id="contact-title">Get in Touch</h2>
+          <form id="contact-form" method="post">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Name" autocomplete="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Email" autocomplete="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Message" required></textarea>
+
+            <button class="button" type="submit">Send Message</button>
+            <p id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>HW7 by Rashed Al Mousa · Design reference: <a href="@">TEMPLATED</a> · Images: <a href="https://unsplash.com/">Unsplash</a></p>
+  </footer>
+
+  <dialog class="lightbox" aria-labelledby="photo-caption">
+    <button class="close-photo" type="button" aria-label="Close photo" autofocus>×</button>
+    <figure>
+      <img alt="">
+      <figcaption id="photo-caption"></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive photography portfolio for the HW7 CSS assignment.">
+  <title>Full Gallery | Snapshot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="sidebar" aria-label="Main navigation">
+    <a href="index.html" aria-label="Home" title="Home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+    </a>
+    <a href="gallery.html" aria-label="Gallery" title="Gallery" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h4l2-3h4l2 3h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="4"/></svg>
+    </a>
+    <a href="index.html#contact" aria-label="Contact" title="Contact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+    </a>
+  </nav>
+  <main id="main">
+    <section class="work gallery-page" aria-labelledby="gallery-title">
+      <h1 id="gallery-title">Full Gallery</h1>
+      <div class="photo-grid">
+        <a class="photo" href="assets/01.jpg">
+          <img src="assets/01.jpg" alt="Portrait of a man indoors" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/05.jpg">
+          <img src="assets/05.jpg" alt="Traditional building surrounded by trees" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/09.jpg">
+          <img src="assets/09.jpg" alt="Vintage vehicle with a board on top" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/02.jpg">
+          <img src="assets/02.jpg" alt="Portrait of a woman in a vehicle" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/06.jpg">
+          <img src="assets/06.jpg" alt="A person walking along a garden path" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/10.jpg">
+          <img src="assets/10.jpg" alt="Brown leather travel bag" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/03.jpg">
+          <img src="assets/03.jpg" alt="A person wearing sunglasses outdoors" width="450" height="450" loading="lazy">
+        </a>
+        <a class="photo" href="assets/07.jpg">
+          <img src="assets/07.jpg" alt="Machu Picchu beneath green mountain peaks" width="450" height="450" loading="lazy">
+        </a>
+      </div>
+      <a class="button" href="index.html#work">Back to Home</a>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>HW7 by Rashed Al Mousa · Design reference: <a href="#">TEMPLATED</a> · Images: <a href="https://unsplash.com/">Unsplash</a></p>
+  </footer>
+
+  <dialog class="lightbox" aria-labelledby="photo-caption">
+    <button class="close-photo" type="button" aria-label="Close photo" autofocus>×</button>
+    <figure>
+      <img alt="">
+      <figcaption id="photo-caption"></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>
